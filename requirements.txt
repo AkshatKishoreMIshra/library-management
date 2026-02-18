@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+streamlit
+requests
+passlib[bcrypt]
+bcrypt
+python-multipart
+pandas
